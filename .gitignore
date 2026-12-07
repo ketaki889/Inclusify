@@ -1,0 +1,27 @@
+
+# Virtual environments
+.venv/
+.venv_new/
+.venv312/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Backup folders
+sign_data_backup_*/
+models_backup_*/
+
+# Private data and temporary files
+sign_data/
+temp_audio.wav
+.env
+.env.*
+
+# VS Code
+.vscode/
+X_train.npy
+X_test.npy
+y_train.npy
+y_test.npy

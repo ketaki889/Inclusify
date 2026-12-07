@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inclusify - Accessibility Tools</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="{{ url_for('static', filename='logo.png') }}" alt="Inclusify Logo" class="logo">
+            <h1>Inclusify</h1>
+            <p>Assistive Communication</p>
+        </header>
+
+        <!-- Speech-to-Text Section -->
+        <section>
+            <h2>Speech-to-Text</h2>
+            <input type="file" id="audio-file" accept="audio/*">
+            <button onclick="convertToText()">Convert to Text</button>
+            <div id="stt-result"></div>
+        </section>
+
+        <!-- Text-to-Speech Section -->
+        <section>
+            <h2>Text-to-Speech</h2>
+            <input type="text" id="text-input" placeholder="Enter text">
+            <button onclick="convertToSpeech()">Convert to Speech</button>
+        </section>
+
+        <!-- Real-Time Sign Language Recognition Section -->
+        <section>
+            <h2>Real-Time Sign Language Recognition</h2>
+            <button onclick="startRealTimeRecognition()">Start Recognition</button>
+        </section>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
